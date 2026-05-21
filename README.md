@@ -223,4 +223,4 @@ If this project is resumed later, the most useful next steps are:
 
 ## License
 
-No project license has been selected yet. Add a license before making the repository public if others should be allowed to reuse the code.
+No project license has been selected yet.

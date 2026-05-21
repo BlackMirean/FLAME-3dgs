@@ -229,4 +229,4 @@ git status --short
 
 ## License
 
-目前还没有选择项目 license。公开仓库前，如果希望别人能复用代码，建议补一个明确的 license。
+目前还没有选择项目 license。
