@@ -1,0 +1,9 @@
+{
+  "report_name": "baseline_report",
+  "metrics": [
+    "landmark_reprojection_error",
+    "silhouette_iou",
+    "identity_similarity"
+  ]
+}
+

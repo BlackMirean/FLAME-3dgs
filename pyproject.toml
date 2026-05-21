@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flame-3dgs"
+version = "0.1.0"
+description = "Research prototype for FLAME-based 2D-to-3D head mesh reconstruction."
+requires-python = ">=3.10"
+dependencies = []
+
+[project.optional-dependencies]
+runtime = [
+  "numpy>=1.26",
+  "opencv-python-headless>=4.10",
+  "pillow>=10.0",
+  "trimesh>=4.0",
+]
+dev = [
+  "pytest>=8.0",
+]
+
+[project.scripts]
+flame-3dgs = "src.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["src", "src.*"]

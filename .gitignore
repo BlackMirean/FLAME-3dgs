@@ -1,0 +1,49 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local environments and runtime state
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.tools/
+.conda-envs/
+.runtime/
+
+# Local agent/editor state
+.agents/
+.codex/
+
+# Private or generated data. Keep only directory placeholders in git.
+data/raw/*
+!data/raw/.gitkeep
+data/interim/*
+!data/interim/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+outputs/*
+!outputs/.gitkeep
+
+# Historical experiment dumps and model assets are local-only.
+archives/results/
+archives/assets/
+third_party/*
+!third_party/.gitkeep
+
+# Common heavy research artifacts
+*.ckpt
+*.pth
+*.pt
+*.tar
+*.pkl
+*.npy
+*.npz
+*.ply
+*.obj
+*.docx

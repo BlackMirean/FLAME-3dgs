@@ -1,0 +1,12 @@
+{
+  "copy_mode": "copy",
+  "allowed_extensions": [
+    ".jpg",
+    ".jpeg",
+    ".png",
+    ".bmp",
+    ".webp"
+  ],
+  "single_subject_name": "subject_0001"
+}
+
